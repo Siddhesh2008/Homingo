@@ -1,0 +1,70 @@
+2026-11-21 13:36:11.486: [INFO] CurrentProfilePath: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 13:36:11.486: [INFO] Profiles total count: 1
+2026-11-21 13:36:11.486: [INFO] Profile: name=Profile 1 path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T13:36:11.465Z
+2026-11-21 13:36:11.486: [INFO] LastUsedProfileDir: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 13:36:11.486: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T13:36:11.465Z
+2026-11-21 13:36:11.486: [INFO] OnDoneLoading sync enabled: 0
+2026-11-21 13:36:11.486: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-21 13:36:11.486: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-21 13:36:11.486: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-21 13:36:11.512: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-21 13:36:12.149: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-21 13:36:12.151: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-11-21 13:36:12.152: [INFO] Primary account changed.
+2026-11-21 13:36:12.152: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-11-21 13:36:12.155: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-11-21 13:36:16.239: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-21 13:36:42.672: [INFO] CurrentProfilePath: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 13:36:42.672: [INFO] Profiles total count: 1
+2026-11-21 13:36:42.672: [INFO] Profile: name=Personal path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T13:36:42.641Z
+2026-11-21 13:36:42.672: [INFO] LastUsedProfileDir: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 13:36:42.672: [INFO] MostRecentlyActiveProfile: name=Personal path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T13:36:42.641Z
+2026-11-21 13:36:42.672: [INFO] OnDoneLoading sync enabled: 1
+2026-11-21 13:36:42.672: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-21 13:36:42.672: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-21 13:36:42.672: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-21 13:36:43.869: [INFO] Sync initialization duration: 713ms
+2026-11-21 13:37:07.874: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-21 13:37:28.809: [INFO] CurrentProfilePath: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 13:37:28.809: [INFO] Profiles total count: 1
+2026-11-21 13:37:28.809: [INFO] Profile: name=Personal path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T13:37:28.786Z
+2026-11-21 13:37:28.809: [INFO] LastUsedProfileDir: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 13:37:28.809: [INFO] MostRecentlyActiveProfile: name=Personal path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T13:37:28.786Z
+2026-11-21 13:37:28.809: [INFO] OnDoneLoading sync enabled: 1
+2026-11-21 13:37:28.809: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-21 13:37:28.809: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-21 13:37:28.809: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-21 13:37:28.918: [INFO] Sync initialization duration: 5ms
+2026-11-21 13:38:29.745: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-21 13:40:44.705: [INFO] CurrentProfilePath: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 13:40:44.705: [INFO] Profiles total count: 1
+2026-11-21 13:40:44.705: [INFO] Profile: name=Personal path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T13:40:44.686Z
+2026-11-21 13:40:44.705: [INFO] LastUsedProfileDir: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 13:40:44.705: [INFO] MostRecentlyActiveProfile: name=Personal path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T13:40:44.686Z
+2026-11-21 13:40:44.705: [INFO] OnDoneLoading sync enabled: 1
+2026-11-21 13:40:44.705: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-21 13:40:44.705: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-21 13:40:44.705: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-21 13:40:45.157: [INFO] Sync initialization duration: 5ms
+2026-11-21 13:42:17.920: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-21 14:19:21.385: [INFO] CurrentProfilePath: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 14:19:21.385: [INFO] Profiles total count: 1
+2026-11-21 14:19:21.385: [INFO] Profile: name=Personal path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T14:19:21.355Z
+2026-11-21 14:19:21.385: [INFO] LastUsedProfileDir: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 14:19:21.385: [INFO] MostRecentlyActiveProfile: name=Personal path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T14:19:21.355Z
+2026-11-21 14:19:21.385: [INFO] OnDoneLoading sync enabled: 1
+2026-11-21 14:19:21.385: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-21 14:19:21.385: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-21 14:19:21.385: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-21 14:19:21.764: [INFO] Sync initialization duration: 6ms
+2026-11-21 14:31:09.103: [INFO] CurrentProfilePath: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 14:31:09.103: [INFO] Profiles total count: 1
+2026-11-21 14:31:09.103: [INFO] Profile: name=Personal path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T14:31:09.075Z
+2026-11-21 14:31:09.103: [INFO] LastUsedProfileDir: C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default
+2026-11-21 14:31:09.103: [INFO] MostRecentlyActiveProfile: name=Personal path=C:\Users\Siddhesh\Documents\Homingo\.c3_desktop_profile\Default lastActive=2026-11-21T14:31:09.075Z
+2026-11-21 14:31:09.103: [INFO] OnDoneLoading sync enabled: 1
+2026-11-21 14:31:09.103: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-21 14:31:09.103: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-21 14:31:09.103: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-21 14:31:09.476: [INFO] Sync initialization duration: 8ms
+2026-11-21 14:31:15.551: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1

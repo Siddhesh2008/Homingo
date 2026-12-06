@@ -1,0 +1,88 @@
+{
+  "name": "c3-tutor",
+  "version": "1.0.0",
+  "description": "C3 — A Tutor for Every Learner: AI-Powered Adaptive Learning Platform",
+  "main": "electron/main.js",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build:client": "npm run build --prefix client",
+    "build:server": "npm run build --prefix server",
+    "build:all": "npm run build --prefix client && npm run build --prefix server",
+    "start": "node server/dist/index.js",
+    "electron:dev": "electron .",
+    "electron:build": "electron-builder --win --x64",
+    "package": "npm run build:all && npm run electron:build"
+  },
+  "author": "C3 Tutor",
+  "license": "MIT",
+  "build": {
+    "appId": "com.c3tutor.app",
+    "productName": "C3 Tutor",
+    "copyright": "Copyright © 2026 C3 Tutor",
+    "directories": {
+      "output": "dist-app"
+    },
+    "files": [
+      "electron/**/*",
+      "server/dist/**/*",
+      "server/node_modules/**/*",
+      "client/dist/**/*",
+      ".env",
+      "server/.env",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "server",
+        "to": "app/server",
+        "filter": [
+          "dist/**/*",
+          "node_modules/**/*",
+          ".env"
+        ]
+      },
+      {
+        "from": "client/dist",
+        "to": "app/client/dist"
+      },
+      {
+        "from": ".env",
+        "to": "app/.env"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": false,
+      "deleteAppDataOnUninstall": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "C3 Tutor"
+    },
+    "portable": {
+      "artifactName": "C3-Tutor-Portable.exe"
+    }
+  },
+  "devDependencies": {
+    "electron-builder": "^26.18.0"
+  }
+}

@@ -1,0 +1,395 @@
+2026-11-21 13:36:11.352: [INFO][Sync] Reset engine, reason: 8
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Bookmarks
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Preferences
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Passwords
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Autofill Profiles
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Autofill
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Extensions
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Sessions
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Extension settings
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: History Delete Directives
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Device Info
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: User Consents
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Send Tab To Self
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Web Apps
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: History
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Saved Tab Group
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Edge Journey
+2026-11-21 13:36:11.352: [INFO][Sync] Stopped: Edge Workspace
+2026-11-21 13:36:11.352: [INFO][Sync] SyncState after authenticated was: NotSignedIn
+2026-11-21 13:36:11.512: [INFO][Sync] Reset engine, reason: 8
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Bookmarks
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Preferences
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Passwords
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Autofill Profiles
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Autofill
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Extensions
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Sessions
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Extension settings
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: History Delete Directives
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Device Info
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: User Consents
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Send Tab To Self
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Web Apps
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: History
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Saved Tab Group
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: WebAuthn Credentials
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Edge Hub App Usage
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Edge Journey
+2026-11-21 13:36:11.512: [INFO][Sync] Stopped: Edge Workspace
+2026-11-21 13:36:12.150: [INFO][Sync] Try to start sync engine
+2026-11-21 13:36:12.151: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Encryption Keys
+2026-11-21 13:36:12.151: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-11-21 13:36:12.151: [INFO][SyncEngineBackend::DoInitialize] Control Types added: Encryption Keys
+2026-11-21 13:36:12.151: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Encryption Keys with reason: 3
+2026-11-21 13:36:12.151: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Configure job was blocked
+2026-11-21 13:36:12.187: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 13:36:12.187: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 13:36:12.187: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-11-21 13:36:12.187: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-11-21 13:36:13.030: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 13:36:13.030: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 13:36:13.030: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-11-21 13:36:13.030: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-11-21 13:36:13.030: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Encryption Keys
+2026-11-21 13:36:14.158: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-11-21 13:36:14.159: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-11-21 13:36:14.159: [INFO][Sync] Configuring for: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys, reason: 3, current state: 0
+2026-11-21 13:36:14.159: [WARN][Sync] Crypto error data types: Passwords, Autofill Profiles, Autofill
+2026-11-21 13:36:14.159: [INFO][Sync] Configure, desired: Bookmarks, Preferences, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys; Allow fail: Passwords, Autofill Profiles, Autofill
+2026-11-21 13:36:14.159: [INFO][Sync] Loading: Bookmarks
+2026-11-21 13:36:14.159: [INFO][Sync] Loading: Preferences
+2026-11-21 13:36:14.159: [INFO][Sync] Loading: Extensions
+2026-11-21 13:36:14.159: [INFO][Sync] Loading: Sessions
+2026-11-21 13:36:14.159: [INFO][Sync] Loading: Extension settings
+2026-11-21 13:36:14.159: [INFO][Sync] Loading: History Delete Directives
+2026-11-21 13:36:14.159: [INFO][Sync] Loading: Device Info
+2026-11-21 13:36:14.160: [INFO][Sync] Loading: User Consents
+2026-11-21 13:36:14.160: [INFO][Sync] Loading: Send Tab To Self
+2026-11-21 13:36:14.160: [INFO][Sync] Loading: Web Apps
+2026-11-21 13:36:14.160: [INFO][Sync] Loading: History
+2026-11-21 13:36:14.160: [INFO][Sync] Loading: Saved Tab Group
+2026-11-21 13:36:14.160: [INFO][Sync] Loading: WebAuthn Credentials
+2026-11-21 13:36:14.160: [INFO][Sync] Loading: Edge Hub App Usage
+2026-11-21 13:36:14.160: [INFO][Sync] Loading: Edge Workspace
+2026-11-21 13:36:14.160: [INFO][Sync] All data types are ready for configure.
+2026-11-21 13:36:14.914: [INFO][Sync] Started DataTypeManager configuration, reason: 5
+2026-11-21 13:36:14.914: [INFO][Sync] Configuring for: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys, reason: 5, current state: 1
+2026-11-21 13:36:14.915: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Bookmarks
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Preferences
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extensions
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Sessions
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Extension settings
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for History Delete Directives
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Device Info
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Send Tab To Self
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Web Apps
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for History
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Saved Tab Group
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for WebAuthn Credentials
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Edge Hub App Usage
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Edge Workspace
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 3
+2026-11-21 13:36:14.915: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:36:14.915: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 3
+2026-11-21 13:36:14.915: [WARN][Sync]     Reconfigure requested while configuration ongoing.
+2026-11-21 13:36:14.915: [INFO][Sync] Configuring for: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys, reason: 5, current state: 2
+2026-11-21 13:36:14.915: [INFO][Sync] Configure, desired: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys; Allow fail: 
+2026-11-21 13:36:14.915: [INFO][Sync] Loading: Passwords
+2026-11-21 13:36:14.915: [INFO][Sync] Loading: Autofill Profiles
+2026-11-21 13:36:14.915: [INFO][Sync] Loading: Autofill
+2026-11-21 13:36:14.915: [INFO][Sync] All data types are ready for configure.
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Passwords
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Autofill Profiles
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for Autofill
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 5
+2026-11-21 13:36:14.915: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:36:14.915: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 3
+2026-11-21 13:36:14.915: [INFO][Sync] Prepare to configure types: Passwords, Device Info, Encryption Keys
+2026-11-21 13:36:14.915: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Passwords, Device Info, Encryption Keys with reason: 5
+2026-11-21 13:36:14.915: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Passwords, Device Info, Encryption Keys
+2026-11-21 13:36:15.495: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Passwords, Device Info, Encryption Keys
+2026-11-21 13:36:15.495: [INFO][Sync] ConfigurationDone, failed: , succeeded: Passwords, Device Info, Encryption Keys, remaining count: 2
+2026-11-21 13:36:15.495: [INFO][Sync] Prepare to configure types: Bookmarks, Preferences, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Send Tab To Self, Web Apps, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys
+2026-11-21 13:36:15.495: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: Bookmarks, Preferences, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Send Tab To Self, Web Apps, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys with reason: 5
+2026-11-21 13:36:15.495: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: Bookmarks, Preferences, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Send Tab To Self, Web Apps, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys
+2026-11-21 13:36:16.063: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: Bookmarks, Preferences, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Send Tab To Self, Web Apps, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys
+2026-11-21 13:36:16.064: [INFO][Sync] ConfigurationDone, failed: , succeeded: Bookmarks, Preferences, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Send Tab To Self, Web Apps, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys, remaining count: 1
+2026-11-21 13:36:16.064: [INFO][Sync] Prepare to configure types: History, Encryption Keys
+2026-11-21 13:36:16.064: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: History, Encryption Keys with reason: 5
+2026-11-21 13:36:16.064: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: History, Encryption Keys
+2026-11-21 13:36:16.239: [INFO][Sync] Reset engine, reason: 0
+2026-11-21 13:36:16.239: [INFO][Sync] Reset engine with reason: 0
+2026-11-21 13:36:16.239: [INFO][SyncSchedulerImpl::OnSyncNetworkError] Syncer error: Network error (ERR_ABORTED)
+2026-11-21 13:36:16.240: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Syncer error: Success
+2026-11-21 13:36:42.491: [INFO][Sync] SyncState after authenticated was: FeatureCanStart
+2026-11-21 13:36:42.742: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 13:36:42.742: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 13:36:42.742: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-11-21 13:36:43.154: [INFO][Sync] Try to start sync engine
+2026-11-21 13:36:43.155: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-11-21 13:36:43.155: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-11-21 13:36:43.155: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:36:43.155: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-11-21 13:36:43.157: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-11-21 13:36:43.157: [INFO][Sync] Configuring for: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys, reason: 4, current state: 0
+2026-11-21 13:36:43.157: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-11-21 13:36:43.158: [INFO][Sync] Configure, desired: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys; Allow fail: 
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Bookmarks
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Preferences
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Passwords
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Autofill Profiles
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Autofill
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Extensions
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Sessions
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Extension settings
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: History Delete Directives
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Device Info
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: User Consents
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Send Tab To Self
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Web Apps
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: History
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Saved Tab Group
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: WebAuthn Credentials
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Edge Hub App Usage
+2026-11-21 13:36:43.158: [INFO][Sync] Loading: Edge Workspace
+2026-11-21 13:36:43.159: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 13:36:43.159: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 13:36:43.160: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-11-21 13:36:43.160: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-11-21 13:36:43.160: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-11-21 13:36:43.162: [INFO][Sync] All data types are ready for configure.
+2026-11-21 13:36:43.163: [INFO][SyncManagerImpl::NudgeForInitialDownload] Initial download nudge for History
+2026-11-21 13:36:43.163: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:36:43.163: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:36:43.163: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 3
+2026-11-21 13:36:43.163: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:36:43.163: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:36:43.166: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-11-21 13:36:43.166: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:36:43.166: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:36:43.167: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-11-21 13:36:43.167: [INFO][Sync] Prepare to configure types: History, Encryption Keys
+2026-11-21 13:36:43.167: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download: History, Encryption Keys with reason: 4
+2026-11-21 13:36:43.167: [INFO][SyncSchedulerImpl::DoConfigurationSyncCycleJob] Blocked types:  and types to download: History, Encryption Keys
+2026-11-21 13:36:43.868: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: History, Encryption Keys
+2026-11-21 13:36:43.869: [INFO][Sync] ConfigurationDone, failed: , succeeded: History, Encryption Keys, remaining count: 0
+2026-11-21 13:36:43.869: [INFO][Sync]     Configuration completed, state: 3
+2026-11-21 13:36:43.869: [INFO][Sync] Configured DataTypeManager: Ok
+2026-11-21 13:36:43.870: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-11-21 13:37:07.874: [INFO][Sync] Reset engine, reason: 0
+2026-11-21 13:37:07.874: [INFO][Sync] Reset engine with reason: 0
+2026-11-21 13:37:28.687: [INFO][Sync] SyncState after authenticated was: FeatureCanStart
+2026-11-21 13:37:28.866: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 13:37:28.866: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 13:37:28.866: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-11-21 13:37:28.910: [INFO][Sync] Try to start sync engine
+2026-11-21 13:37:28.912: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-11-21 13:37:28.912: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-11-21 13:37:28.912: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:37:28.912: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-11-21 13:37:28.913: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-11-21 13:37:28.913: [INFO][Sync] Configuring for: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys, reason: 4, current state: 0
+2026-11-21 13:37:28.913: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-11-21 13:37:28.914: [INFO][Sync] Configure, desired: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys; Allow fail: 
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Bookmarks
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Preferences
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Passwords
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Autofill Profiles
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Autofill
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Extensions
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Sessions
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Extension settings
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: History Delete Directives
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Device Info
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: User Consents
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Send Tab To Self
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Web Apps
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: History
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Saved Tab Group
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: WebAuthn Credentials
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Edge Hub App Usage
+2026-11-21 13:37:28.914: [INFO][Sync] Loading: Edge Workspace
+2026-11-21 13:37:28.916: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 13:37:28.916: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 13:37:28.916: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-11-21 13:37:28.916: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-11-21 13:37:28.916: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-11-21 13:37:28.917: [INFO][Sync] All data types are ready for configure.
+2026-11-21 13:37:28.917: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:37:28.917: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:37:28.917: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 3
+2026-11-21 13:37:28.917: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:37:28.917: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:37:28.917: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-11-21 13:37:28.917: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:37:28.917: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:37:28.917: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-11-21 13:37:28.917: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:37:28.917: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:37:28.917: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-11-21 13:37:28.917: [INFO][Sync]     Configuration completed, state: 3
+2026-11-21 13:37:28.918: [INFO][Sync] Configured DataTypeManager: Ok
+2026-11-21 13:37:28.919: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-11-21 13:38:29.745: [INFO][Sync] Reset engine, reason: 0
+2026-11-21 13:38:29.745: [INFO][Sync] Reset engine with reason: 0
+2026-11-21 13:40:44.590: [INFO][Sync] SyncState after authenticated was: FeatureCanStart
+2026-11-21 13:40:45.149: [INFO][Sync] Try to start sync engine
+2026-11-21 13:40:45.151: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-11-21 13:40:45.151: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-11-21 13:40:45.151: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:40:45.152: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-11-21 13:40:45.152: [INFO][Sync] Configuring for: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys, reason: 4, current state: 0
+2026-11-21 13:40:45.152: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-11-21 13:40:45.153: [INFO][Sync] Configure, desired: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys; Allow fail: 
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Bookmarks
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Preferences
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Passwords
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Autofill Profiles
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Autofill
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Extensions
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Sessions
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Extension settings
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: History Delete Directives
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Device Info
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: User Consents
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Send Tab To Self
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Web Apps
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: History
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Saved Tab Group
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: WebAuthn Credentials
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Edge Hub App Usage
+2026-11-21 13:40:45.153: [INFO][Sync] Loading: Edge Workspace
+2026-11-21 13:40:45.154: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 13:40:45.154: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 13:40:45.154: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-11-21 13:40:45.155: [INFO][Sync] All data types are ready for configure.
+2026-11-21 13:40:45.156: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:40:45.156: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:40:45.156: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 3
+2026-11-21 13:40:45.156: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:40:45.156: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:40:45.156: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-11-21 13:40:45.156: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:40:45.156: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:40:45.156: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-11-21 13:40:45.156: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 13:40:45.156: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 13:40:45.156: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-11-21 13:40:45.156: [INFO][Sync]     Configuration completed, state: 3
+2026-11-21 13:40:45.156: [INFO][Sync] Configured DataTypeManager: Ok
+2026-11-21 13:40:45.157: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-11-21 13:40:45.546: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 13:40:45.546: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 13:40:45.546: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-11-21 13:40:45.546: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-11-21 13:40:45.546: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-11-21 13:42:17.921: [INFO][Sync] Reset engine, reason: 0
+2026-11-21 13:42:17.921: [INFO][Sync] Reset engine with reason: 0
+2026-11-21 14:19:21.238: [INFO][Sync] SyncState after authenticated was: FeatureCanStart
+2026-11-21 14:19:21.754: [INFO][Sync] Try to start sync engine
+2026-11-21 14:19:21.757: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-11-21 14:19:21.757: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-11-21 14:19:21.757: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 14:19:21.758: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-11-21 14:19:21.759: [INFO][Sync] Configuring for: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys, reason: 4, current state: 0
+2026-11-21 14:19:21.759: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-11-21 14:19:21.759: [INFO][Sync] Configure, desired: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys; Allow fail: 
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Bookmarks
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Preferences
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Passwords
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Autofill Profiles
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Autofill
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Extensions
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Sessions
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Extension settings
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: History Delete Directives
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Device Info
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: User Consents
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Send Tab To Self
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Web Apps
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: History
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Saved Tab Group
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: WebAuthn Credentials
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Edge Hub App Usage
+2026-11-21 14:19:21.759: [INFO][Sync] Loading: Edge Workspace
+2026-11-21 14:19:21.762: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 14:19:21.762: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 14:19:21.762: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-11-21 14:19:21.762: [INFO][Sync] All data types are ready for configure.
+2026-11-21 14:19:21.763: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 14:19:21.763: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 14:19:21.763: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 3
+2026-11-21 14:19:21.763: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 14:19:21.763: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 14:19:21.763: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-11-21 14:19:21.763: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 14:19:21.763: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 14:19:21.763: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-11-21 14:19:21.763: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 14:19:21.763: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 14:19:21.763: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-11-21 14:19:21.763: [INFO][Sync]     Configuration completed, state: 3
+2026-11-21 14:19:21.763: [INFO][Sync] Configured DataTypeManager: Ok
+2026-11-21 14:19:21.764: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-11-21 14:19:22.090: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 14:19:22.090: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 14:19:22.090: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-11-21 14:19:22.091: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-11-21 14:19:22.091: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-11-21 14:31:08.956: [INFO][Sync] SyncState after authenticated was: FeatureCanStart
+2026-11-21 14:31:09.463: [INFO][Sync] Try to start sync engine
+2026-11-21 14:31:09.466: [INFO][SyncEngineBackend::LoadAndConnectNigoriController] Load and connect Nigori controller
+2026-11-21 14:31:09.466: [INFO][SyncEngineBackend::DoInitialize] Control Types added: 
+2026-11-21 14:31:09.466: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 14:31:09.469: [INFO][Sync] Started DataTypeManager configuration, reason: 4
+2026-11-21 14:31:09.469: [INFO][Sync] Configuring for: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys, reason: 4, current state: 0
+2026-11-21 14:31:09.469: [INFO][SyncEngineBackend::DoStartConfiguration] Start configuration
+2026-11-21 14:31:09.469: [INFO][Sync] Configure, desired: Bookmarks, Preferences, Passwords, Autofill Profiles, Autofill, Extensions, Sessions, Extension settings, History Delete Directives, Device Info, User Consents, Send Tab To Self, Web Apps, History, Saved Tab Group, WebAuthn Credentials, Edge Hub App Usage, Edge Workspace, Encryption Keys; Allow fail: 
+2026-11-21 14:31:09.469: [INFO][Sync] Loading: Bookmarks
+2026-11-21 14:31:09.469: [INFO][Sync] Loading: Preferences
+2026-11-21 14:31:09.469: [INFO][Sync] Loading: Passwords
+2026-11-21 14:31:09.469: [INFO][Sync] Loading: Autofill Profiles
+2026-11-21 14:31:09.469: [INFO][Sync] Loading: Autofill
+2026-11-21 14:31:09.469: [INFO][Sync] Loading: Extensions
+2026-11-21 14:31:09.469: [INFO][Sync] Loading: Sessions
+2026-11-21 14:31:09.469: [INFO][Sync] Loading: Extension settings
+2026-11-21 14:31:09.469: [INFO][Sync] Loading: History Delete Directives
+2026-11-21 14:31:09.470: [INFO][Sync] Loading: Device Info
+2026-11-21 14:31:09.470: [INFO][Sync] Loading: User Consents
+2026-11-21 14:31:09.470: [INFO][Sync] Loading: Send Tab To Self
+2026-11-21 14:31:09.470: [INFO][Sync] Loading: Web Apps
+2026-11-21 14:31:09.470: [INFO][Sync] Loading: History
+2026-11-21 14:31:09.470: [INFO][Sync] Loading: Saved Tab Group
+2026-11-21 14:31:09.470: [INFO][Sync] Loading: WebAuthn Credentials
+2026-11-21 14:31:09.470: [INFO][Sync] Loading: Edge Hub App Usage
+2026-11-21 14:31:09.470: [INFO][Sync] Loading: Edge Workspace
+2026-11-21 14:31:09.472: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 14:31:09.472: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 14:31:09.472: [INFO][Sync] Credentials changed for: EdgeSyncScopeNew
+2026-11-21 14:31:09.473: [INFO][Sync] All data types are ready for configure.
+2026-11-21 14:31:09.473: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 14:31:09.473: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 14:31:09.474: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 3
+2026-11-21 14:31:09.474: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 14:31:09.474: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 14:31:09.474: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 2
+2026-11-21 14:31:09.474: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 14:31:09.474: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 14:31:09.474: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 1
+2026-11-21 14:31:09.474: [INFO][SyncManagerImpl::ConfigureSyncer] Types to download:  with reason: 4
+2026-11-21 14:31:09.474: [INFO][SyncEngineBackend::DoFinishConfigureDataTypes] Failed to download types:  and succeeded types: 
+2026-11-21 14:31:09.474: [INFO][Sync] ConfigurationDone, failed: , succeeded: , remaining count: 0
+2026-11-21 14:31:09.474: [INFO][Sync]     Configuration completed, state: 3
+2026-11-21 14:31:09.474: [INFO][Sync] Configured DataTypeManager: Ok
+2026-11-21 14:31:09.476: [INFO][SyncEngineBackend::DoStartSyncing] Start syncing
+2026-11-21 14:31:10.037: [INFO][SyncAuthManager::SetLastAuthError] Current auth error: None
+2026-11-21 14:31:10.037: [INFO][SyncAuthManager::EdgeLogTokenErrorState] Token error with: None for account type: MSA
+2026-11-21 14:31:10.037: [INFO][Sync] Credentials changed for: EdgeSyncKeyDataScope
+2026-11-21 14:31:10.037: [INFO][SyncEngineBackend::DoUpdateKeyDataCredentials] Update key data credentials
+2026-11-21 14:31:10.037: [INFO][SyncEngineBackend::DoUpdateCredentials] Update credentials
+2026-11-21 14:31:15.551: [INFO][Sync] Reset engine, reason: 0
+2026-11-21 14:31:15.551: [INFO][Sync] Reset engine with reason: 0
